@@ -24,7 +24,7 @@ export const Navbar = () => {
               <span className="text-sm font-bold tracking-tight text-zinc-950 sm:text-base transition-colors group-hover:text-zinc-700">
                 {SITE_CONFIG.name}
               </span>
-              <span className="font-mono text-[10px] tracking-widest text-zinc-400">
+              <span className="font-mono text-[10px] tracking-widest text-zinc-500">
                 {SITE_CONFIG.sanskrit}
               </span>
             </div>

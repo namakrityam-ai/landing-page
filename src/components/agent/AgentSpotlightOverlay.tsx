@@ -19,7 +19,7 @@ export const AgentSpotlightOverlay = () => {
           <div className="inline-flex items-center gap-2.5 rounded-full border border-zinc-800 bg-zinc-950/95 px-4 py-2 text-xs font-medium text-white shadow-[0_20px_50px_-14px_rgba(0,0,0,0.45)] backdrop-blur-md">
             <span className="animate-pulse-beam h-2 w-2 rounded-full bg-white" />
             <Compass className="h-3.5 w-3.5 text-zinc-300" />
-            <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+            <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
               Live Guide
             </span>
             <span className="text-zinc-100">{spotlight.caption}</span>

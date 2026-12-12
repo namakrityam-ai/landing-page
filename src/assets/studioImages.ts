@@ -1,9 +1,9 @@
-import heroCenterpieceImg from "./images/hero-centerpiece.jpg";
-import serviceAiImg from "./images/service-ai.jpg";
-import serviceSecurityImg from "./images/service-security.jpg";
-import serviceWebImg from "./images/service-web.jpg";
-import serviceInfraImg from "./images/service-infra.jpg";
-import studioAboutImg from "./images/studio-about.jpg";
+import heroCenterpieceImg from "./images/hero-centerpiece.webp";
+import serviceAiImg from "./images/service-ai.webp";
+import serviceSecurityImg from "./images/service-security.webp";
+import serviceWebImg from "./images/service-web.webp";
+import serviceInfraImg from "./images/service-infra.webp";
+import studioAboutImg from "./images/studio-about.webp";
 
 export const HERO_CENTERPIECE_IMG = heroCenterpieceImg;
 export const SERVICE_AI_IMG = serviceAiImg;

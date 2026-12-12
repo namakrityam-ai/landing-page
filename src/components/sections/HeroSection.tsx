@@ -90,8 +90,12 @@ export const HeroSection = () => {
               </Link>
             </div>
 
+            <p className="mt-3 text-xs text-zinc-500">
+              Senior engineer replies within 24h · 30-min architecture call under NDA
+            </p>
+
             {/* Grounded Engineering Guarantees */}
-            <div className="mt-7 grid max-w-xl grid-cols-1 gap-2.5 border-t border-zinc-200/80 pt-5 sm:grid-cols-3 sm:gap-3">
+            <div className="mt-6 grid max-w-xl grid-cols-1 gap-2.5 border-t border-zinc-200/80 pt-5 sm:grid-cols-3 sm:gap-3">
               {[
                 "100% Client IP Ownership",
                 "4–8 Week Delivery Sprints",
@@ -174,7 +178,7 @@ export const HeroSection = () => {
       {/* Elevated Pill Tech Marquee Pinned Cleanly at Hero Bottom */}
       <div className="relative z-10 border-t border-zinc-200 bg-zinc-50/75 py-3">
         <div className="container-page flex items-center gap-3 overflow-hidden sm:gap-6">
-          <span className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-zinc-400 sm:text-[11px]">
+          <span className="shrink-0 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-zinc-500 sm:text-[11px]">
             Core Stack
           </span>
           <div className="relative min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
