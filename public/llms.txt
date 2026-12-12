@@ -1,0 +1,41 @@
+# NAMA Krityam
+
+> Independent software development, applied AI agent engineering, digital marketing & technical SEO architecture, and defensive cybersecurity studio (Jaipur, India — Remote Worldwide).
+
+## Core Services
+- **Custom Software & SaaS Web Development**: Production React, Next.js, TypeScript, Python/FastAPI, PostgreSQL & MongoDB platforms ([Services](https://www.namakrityam.com/services)).
+- **AI Development & Multi-Agent Automation**: Deterministic LangGraph workflows, multi-model Gemini/Claude/OpenAI routing, human approval gates, and interactive AI showroom lead-capture agents.
+- **Digital Marketing, Technical SEO & AI Search (GEO)**: Crawlable pre-rendered architecture, JSON-LD schema graphs, Core Web Vitals optimization, topic-cluster content systems, and high-converting inbound funnels.
+- **Defensive Cybersecurity & Cloud DevOps**: OWASP ASVS code audits, code-enforced authorization scope guards, Docker container isolation, and CI/CD pipelines.
+
+## Internal Lab Systems
+- **AgencyOS**: Multi-agent virtual company orchestration platform ([Products](https://www.namakrityam.com/products)).
+- **Veda Design Architecture**: Monochrome gallery-grade design tokens and accessible React primitives.
+- **Sentinel Scope Guard**: Cryptographic authorization boundary verification for defensive assessments.
+- **Aegis Eval Harness**: Regression and token-cost benchmarking suite for production LLM pipelines.
+
+## Key Pages
+- [Home](https://www.namakrityam.com/)
+- [Services](https://www.namakrityam.com/services)
+- [Lab Systems & Products](https://www.namakrityam.com/products)
+- [Engineering & SEO Journal](https://www.namakrityam.com/blog)
+- [Start a Project / Onboarding](https://www.namakrityam.com/onboarding)
+- [About NAMA Krityam](https://www.namakrityam.com/about)
+- [Contact](https://www.namakrityam.com/contact)
+
+## Published Guides & Playbooks
+- [Custom AI Agent Development Guide: Architecture, Cost & Production Playbook](https://www.namakrityam.com/blog/custom-ai-agent-development-cost-architecture-guide) — A practical engineering breakdown for founders and CTOs evaluating custom AI development: LangGraph state machines, multi-model routing, human approval gates, and real API cost math.
+- [Technical SEO & AI Search (GEO) Playbook: Ranking High on Google & ChatGPT](https://www.namakrityam.com/blog/technical-seo-and-ai-search-geo-playbook-for-businesses) — Modern digital marketing requires engineering-grade SEO. Learn how crawlable route pre-rendering, JSON-LD schema graphs, Core Web Vitals, and llms.txt drive compounding organic traffic.
+- [Custom Software & SaaS Development Guide: Tech Stack, Timelines & Architecture](https://www.namakrityam.com/blog/custom-software-development-architecture-guide-startups) — How founders ship scalable custom web applications and B2B SaaS products without technical debt: choosing React, Next.js, TypeScript, PostgreSQL, and predictable sprint milestones.
+- [High-Converting Digital Marketing Funnels: Pairing SEO With AI Lead Capture](https://www.namakrityam.com/blog/digital-marketing-conversion-funnels-ai-lead-capture) — Traffic without conversion wastes ad spend and SEO effort. Discover how interactive AI showroom advisors guide visitors across pages and capture 3x more qualified phone & email leads.
+- [Why Production AI Agents Need Explicit State Machines](https://www.namakrityam.com/blog/deterministic-orchestration-for-production-ai-agents) — Unconstrained prompt loops fail silently in production. Wrapping LLM reasoning inside transactional state transitions makes multi-agent execution auditable and recoverable.
+- [Enforcing Security Scope in Code, Not System Prompts](https://www.namakrityam.com/blog/code-enforced-scope-guards-for-automated-security) — Prompt instructions alone cannot be trusted to constrain autonomous tools. Learn how mandatory SecurityScope wrappers keep defensive tooling strictly inside authorized targets.
+- [Zero-Simulation Interfaces: Binding Product UI Directly to Execution](https://www.namakrityam.com/blog/eliminating-fake-state-in-realtime-engineering-uis) — Progress bars that animate blindly erode operator trust. Replacing optimistic guesses with Postgres LISTEN/NOTIFY streams delivers honest, low-latency feedback.
+- [Architectural Dependency Rules That Scale With Your Team](https://www.namakrityam.com/blog/strict-typescript-boundaries-in-monorepos) — How unidirectional package boundaries and automated AST checks prevent circular imports before they stall feature velocity.
+- [Sandboxing Coding Agents With Ephemeral Containers](https://www.namakrityam.com/blog/isolated-docker-workspaces-for-ai-code-generation) — Running agent-authored tests directly on a shared host risks filesystem corruption and secret leakage. Here is our pattern for single-task container isolation.
+- [Token & Latency Budgeting Across Heterogeneous LLM Providers](https://www.namakrityam.com/blog/cost-observability-for-multi-model-pipelines) — How routing routine classification to compact models while reserving frontier reasoning for complex synthesis keeps AI unit economics predictable.
+
+## Contact
+- Website: https://www.namakrityam.com
+- Email: namakrityam@gmail.com
+- WhatsApp / Phone: +91 73003 00481
