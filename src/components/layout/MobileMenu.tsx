@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, X } from "lucide-react";
+import { X } from "lucide-react";
 import { NAV_LINKS, SITE_CONFIG } from "@/utils/constants";
 import { cn } from "@/lib/utils";
 
@@ -39,23 +39,23 @@ export const MobileMenu = ({ open, onClose }: MobileMenuProps) => {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-[100] flex flex-col bg-white text-zinc-950 md:hidden"
+          className="fixed inset-0 z-[100] flex flex-col bg-white text-ink md:hidden"
         >
-          <div className="container-page flex h-16 items-center justify-between border-b border-zinc-200">
-            <span className="text-sm font-bold tracking-tight text-zinc-950">
+          <div className="wrap flex h-16 items-center justify-between border-b border-line">
+            <span className="font-display text-[17px] font-semibold tracking-tight text-ink">
               {SITE_CONFIG.name}
             </span>
             <button
               type="button"
               aria-label="Close navigation menu"
               onClick={onClose}
-              className="grid h-10 w-10 place-items-center rounded-full border border-zinc-200 text-zinc-950 hover:bg-zinc-100"
+              className="grid h-10 w-10 place-items-center rounded-full border border-line text-ink hover:bg-glaze"
             >
               <X className="h-4 w-4" />
             </button>
           </div>
 
-          <nav aria-label="Mobile" className="container-page flex flex-1 flex-col gap-1 py-6">
+          <nav aria-label="Mobile" className="wrap flex flex-1 flex-col gap-1 py-6">
             {NAV_LINKS.map((item) => (
               <NavLink
                 key={item.to}
@@ -63,10 +63,8 @@ export const MobileMenu = ({ open, onClose }: MobileMenuProps) => {
                 onClick={onClose}
                 className={({ isActive }) =>
                   cn(
-                    "rounded-lg px-4 py-3.5 text-base font-medium transition-colors",
-                    isActive
-                      ? "bg-zinc-950 text-white"
-                      : "text-zinc-700 hover:bg-zinc-100 hover:text-zinc-950",
+                    "border-b border-line py-4 font-display text-2xl font-semibold transition-colors",
+                    isActive ? "text-cobalt" : "text-ink",
                   )
                 }
               >
@@ -74,17 +72,16 @@ export const MobileMenu = ({ open, onClose }: MobileMenuProps) => {
               </NavLink>
             ))}
 
-            <div className="mt-auto border-t border-zinc-200 pt-6">
+            <div className="mt-auto pt-6">
               <Link
                 to="/onboarding"
                 onClick={onClose}
-                className="flex w-full items-center justify-center gap-2 rounded-full bg-zinc-950 py-3.5 text-sm font-semibold text-white hover:bg-zinc-800"
+                className="btn-primary w-full"
               >
-                Start a Project
-                <ArrowUpRight className="h-4 w-4" />
+                Get a fixed quote
               </Link>
-              <p className="mt-4 text-center font-mono text-[11px] text-zinc-500">
-                {SITE_CONFIG.email} · {SITE_CONFIG.whatsappDisplay}
+              <p className="mt-4 text-center text-sm text-mute">
+                {SITE_CONFIG.email}, {SITE_CONFIG.whatsappDisplay}
               </p>
             </div>
           </nav>

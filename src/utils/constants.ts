@@ -137,7 +137,6 @@ export const BRAND = {
 export const NAV_LINKS: NavItem[] = [
   { label: "Services", to: "/services" },
   { label: "Products", to: "/products" },
-  { label: "Research", to: "/research" },
   { label: "About", to: "/about" },
   { label: "Blog", to: "/blog" },
   { label: "Contact", to: "/contact" },
