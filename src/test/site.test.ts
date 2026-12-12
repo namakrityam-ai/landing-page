@@ -36,15 +36,15 @@ describe("NAMA Krityam site configuration & data integrity", () => {
     expect(serialized).not.toContain("sentrymesh.io");
   });
 
-  it("ships all bespoke bundled studio JPEGs in src/assets/images/ and OG image in public/images/", () => {
+  it("ships all bespoke bundled studio WebP images in src/assets/images/ and OG image in public/images/", () => {
     const assetImagesDir = path.resolve(process.cwd(), "src/assets/images");
     const requiredFiles = [
-      "hero-centerpiece.jpg",
-      "service-ai.jpg",
-      "service-security.jpg",
-      "service-web.jpg",
-      "service-infra.jpg",
-      "studio-about.jpg",
+      "hero-centerpiece.webp",
+      "service-ai.webp",
+      "service-security.webp",
+      "service-web.webp",
+      "service-infra.webp",
+      "studio-about.webp",
     ];
     for (const file of requiredFiles) {
       expect(fs.existsSync(path.join(assetImagesDir, file))).toBe(true);

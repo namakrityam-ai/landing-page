@@ -219,7 +219,7 @@ const Blog = () => {
                 aria-label="Table of contents"
                 className="mt-6 rounded-xl border border-zinc-200 bg-white p-5"
               >
-                <div className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-400">
+                <div className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">
                   In This Guide
                 </div>
                 <ol className="mt-2.5 space-y-1.5 text-sm">
@@ -229,7 +229,7 @@ const Blog = () => {
                         href={`#${section.id}`}
                         className="inline-flex items-center gap-2 font-medium text-zinc-700 hover:text-zinc-950 hover:underline underline-offset-4"
                       >
-                        <span className="font-mono text-xs text-zinc-400">0{i + 1}</span>
+                        <span className="font-mono text-xs text-zinc-500">0{i + 1}</span>
                         <span>{section.heading}</span>
                       </a>
                     </li>
@@ -297,7 +297,7 @@ const Blog = () => {
               variants={fadeUp}
               className="mt-12 rounded-xl border border-zinc-950 bg-zinc-950 p-6 sm:p-8 text-white"
             >
-              <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400">
+              <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500">
                 Build With NAMA Krityam
               </span>
               <h2 className="mt-2 text-2xl font-bold tracking-tight">
@@ -349,7 +349,7 @@ const Blog = () => {
                     className="group flex flex-col justify-between rounded-lg border border-zinc-200 bg-white p-4 transition-colors hover:border-zinc-950"
                   >
                     <div>
-                      <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400">
+                      <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-500">
                         {rel.category}
                       </span>
                       <h3 className="mt-1.5 line-clamp-2 text-sm font-bold leading-snug text-zinc-950 group-hover:underline">
@@ -580,7 +580,7 @@ const Blog = () => {
                               </p>
                             </div>
 
-                            <div className="mt-2 flex items-center justify-between font-mono text-[10px] text-zinc-400">
+                            <div className="mt-2 flex items-center justify-between font-mono text-[10px] text-zinc-500">
                               <time dateTime={post.isoDate}>{post.date}</time>
                               <span className="inline-flex items-center gap-1 font-sans text-xs font-semibold text-zinc-950">
                                 Read

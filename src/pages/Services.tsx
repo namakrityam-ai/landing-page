@@ -190,7 +190,7 @@ const Services = () => {
                     </div>
 
                     <div className="mt-3">
-                      <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400">
+                      <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-500">
                         {service.group}
                       </span>
                       <p className="mt-0.5 truncate text-xs font-bold text-zinc-950 sm:text-sm">
@@ -277,7 +277,7 @@ const Services = () => {
                         {activeService.idealFor}
                       </p>
 
-                      <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+                      <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
                         Core Deliverables ({activeService.deliverables.length})
                       </p>
                       <ul className="mt-2.5 grid gap-2 sm:grid-cols-2">
@@ -551,7 +551,7 @@ const Services = () => {
                     <PhaseIcon className="h-5 w-5" />
                   </span>
                   <div>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
                       Phase 0{activePhase + 1} of 0{ONBOARDING_STEPS.length}
                     </span>
                     <h3 className="mt-0.5 text-lg font-bold text-zinc-950 md:text-xl">
@@ -564,7 +564,7 @@ const Services = () => {
                 </div>
 
                 <div className="shrink-0 border-t border-zinc-100 pt-3 sm:border-l sm:border-t-0 sm:pl-6 sm:pt-0">
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400">
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-500">
                     Completion
                   </span>
                   <span className="mt-1 block font-serif italic text-3xl text-zinc-950">
@@ -584,7 +584,7 @@ const Services = () => {
       <section className="bg-zinc-50/50 py-12 md:py-16">
         <div className="container-page flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div className="max-w-xl">
-            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400">
+            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500">
               Ready to Scope?
             </span>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-zinc-950 md:text-3xl">

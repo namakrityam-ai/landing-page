@@ -141,7 +141,7 @@ export const LabSystemsShowcase = () => {
                         >
                           0{idx + 1}
                         </span>
-                        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
                           {product.category}
                         </span>
                       </div>
@@ -194,7 +194,7 @@ export const LabSystemsShowcase = () => {
                 </span>
               </div>
 
-              <span className="font-mono text-[11px] text-zinc-400">
+              <span className="font-mono text-[11px] text-zinc-500">
                 Swipe card or click stack
               </span>
             </div>
@@ -212,7 +212,7 @@ export const LabSystemsShowcase = () => {
               return (
                 <div className="overflow-hidden rounded-lg border border-zinc-950/90 bg-white shadow-soft sm:hidden">
                   <div className="relative h-44 w-full overflow-hidden bg-zinc-100">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={mobileImg}
                       alt={mobileProduct.name}
                       className="h-full w-full object-cover contrast-[1.06] brightness-[1.02]"
@@ -223,7 +223,7 @@ export const LabSystemsShowcase = () => {
                     </span>
                   </div>
                   <div className="p-5">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
                       {mobileProduct.status}
                     </span>
                     <h3 className="mt-1 text-xl font-bold text-zinc-950">
@@ -346,7 +346,7 @@ export const LabSystemsShowcase = () => {
                       {/* Right Concise Editorial Spec Panel */}
                       <div className="flex min-h-0 flex-col justify-between border-t border-zinc-100 bg-white p-5 sm:col-span-6 sm:border-l sm:border-t-0 xl:p-6">
                         <div className="min-w-0">
-                          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+                          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
                             {product.status}
                           </span>
                           <h3 className="mt-1 text-xl font-bold leading-snug text-zinc-950">

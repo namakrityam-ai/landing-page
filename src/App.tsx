@@ -15,7 +15,7 @@ const App = () => (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Sonner position="bottom-left" />
-        <BrowserRouter>
+        <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
           <AgentConciergeProvider>
             <AppRoutes />
             <AgentSpotlightOverlay />

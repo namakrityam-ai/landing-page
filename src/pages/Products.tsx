@@ -174,14 +174,14 @@ const Products = () => {
                       />
                     )}
                     <div className="h-11 w-11 shrink-0 overflow-hidden rounded-md border border-zinc-200 bg-zinc-100">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={thumb}
                         alt={product.name}
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
                       />
                     </div>
                     <div className="min-w-0 flex-1">
-                      <span className="block truncate font-mono text-[9px] uppercase tracking-[0.12em] text-zinc-400">
+                      <span className="block truncate font-mono text-[9px] uppercase tracking-[0.12em] text-zinc-500">
                         {product.status}
                       </span>
                       <span className="mt-0.5 block truncate text-xs font-bold text-zinc-950 sm:text-sm">
@@ -239,7 +239,7 @@ const Products = () => {
                       transition={{ duration: 0.3, ease: EASE_OUT }}
                       className="relative h-full w-full"
                     >
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={productImg}
                         alt={activeProduct.name}
                         className="h-full w-full object-cover contrast-[1.06] brightness-[1.02]"
@@ -257,7 +257,7 @@ const Products = () => {
                       transition={{ duration: 0.25, ease: EASE_OUT }}
                       className="relative flex h-full w-full flex-col justify-between bg-grid-architectural bg-white p-4"
                     >
-                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
                         Live System Topology · {activeProduct.name}
                       </span>
 
@@ -364,7 +364,7 @@ const Products = () => {
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
                           {activeProduct.category} · {activeProduct.status}
                         </span>
                         <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 font-mono text-[10px] font-medium text-zinc-700">
@@ -473,7 +473,7 @@ const Products = () => {
       <section className="bg-zinc-50/40 py-12 md:py-16">
         <div className="container-page flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div className="max-w-xl">
-            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400">
+            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500">
               Live Architecture Demo
             </span>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-zinc-950 md:text-3xl">
@@ -546,7 +546,7 @@ const Products = () => {
                 </p>
 
                 <div>
-                  <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">
+                  <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">
                     Key Capabilities
                   </p>
                   <ul className="space-y-2">

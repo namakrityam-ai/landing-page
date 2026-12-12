@@ -56,7 +56,7 @@ const Contact = () => {
       if (submission.mode === "endpoint") {
         toast.success("Inquiry transmitted to NAMA Krityam.");
       } else {
-        toast.info("Inquiry formatted — choose Email or WhatsApp below to dispatch.");
+        toast.info("Your message is ready — send it via WhatsApp or email below.");
       }
     } catch (error) {
       toast.error(
@@ -111,7 +111,7 @@ const Contact = () => {
                     <Mail className="h-4 w-4" />
                   </span>
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">
                       Studio Email
                     </p>
                     <a
@@ -137,7 +137,7 @@ const Contact = () => {
                     <MessageSquare className="h-4 w-4" />
                   </span>
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">
                       Direct Line / WhatsApp
                     </p>
                     <a
@@ -165,7 +165,7 @@ const Contact = () => {
                     <MapPin className="h-4 w-4" />
                   </span>
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">
                       Laboratory Location
                     </p>
                     <p className="mt-1 text-sm font-semibold text-zinc-950">
@@ -199,12 +199,12 @@ const Contact = () => {
                           <h2 className="text-xl font-bold text-zinc-950">
                             {result.mode === "endpoint"
                               ? "Inquiry Received"
-                              : "Inquiry Ready to Dispatch"}
+                              : "Almost done — send your message"}
                           </h2>
                           <p className="mt-1 text-sm text-zinc-600">
                             {result.mode === "endpoint"
                               ? "Your message has been delivered to our studio inbox. Keep a copy below if needed."
-                              : "This static site packages your structured brief below. Choose WhatsApp or Email to send immediately:"}
+                              : "One last step — send it the way you prefer. A senior engineer replies within 1 business day."}
                           </p>
                         </div>
                       </div>
@@ -347,7 +347,7 @@ const Contact = () => {
                         disabled={isSubmitting}
                         className="group btn-lift inline-flex w-full items-center justify-center gap-2 rounded-full bg-zinc-950 py-3.5 text-sm font-semibold text-white hover:bg-zinc-800 disabled:opacity-50"
                       >
-                        {isSubmitting ? "Preparing..." : "Continue to Dispatch"}
+                        {isSubmitting ? "Sending..." : SITE_CONFIG.contactEndpoint ? "Send Message" : "Continue"}
                         <Send className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </button>
                     </motion.form>

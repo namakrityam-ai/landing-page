@@ -143,7 +143,7 @@ const Onboarding = () => {
       if (submission.mode === "endpoint") {
         toast.success("Project brief transmitted successfully.");
       } else {
-        toast.info("Proposal packaged — dispatch via WhatsApp or Email below.");
+        toast.info("Your brief is ready — send it via WhatsApp or email below.");
       }
     } catch (error) {
       toast.error(
@@ -182,7 +182,7 @@ const Onboarding = () => {
             {/* Progress indicator */}
             <div className="mt-6">
               <div className="mb-2 flex items-center justify-between font-mono text-[11px] text-zinc-500">
-                <span>{result ? "Brief Packaged" : `Step ${step} of 3`}</span>
+                <span>{result ? "Brief Ready" : `Step ${step} of 3`}</span>
                 <span>{progressPct}%</span>
               </div>
               <div className="h-1.5 w-full overflow-hidden rounded-full bg-zinc-100">
@@ -218,7 +218,7 @@ const Onboarding = () => {
                       <p className="mt-1 text-sm text-zinc-600">
                         {result.mode === "endpoint"
                           ? "Our technical leads have received your specification and will reply within 1 business day."
-                          : "Complete payload formatted below with every selected field. Send immediately via WhatsApp or Email:"}
+                          : "One last step — send your brief via WhatsApp or email. Our technical leads reply within 1 business day."}
                       </p>
                     </div>
                   </div>
@@ -560,7 +560,7 @@ const Onboarding = () => {
                           onClick={handleFinish}
                           className="group btn-lift inline-flex items-center gap-2 rounded-full bg-zinc-950 px-7 py-3 text-xs font-semibold text-white hover:bg-zinc-800 disabled:opacity-50"
                         >
-                          {isSubmitting ? "Packaging Brief..." : "Submit Proposal Brief"}
+                          {isSubmitting ? "Sending..." : "Submit Project Brief"}
                           <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
                         </button>
                       </div>
