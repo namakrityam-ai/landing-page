@@ -1,38 +1,55 @@
 import { Link } from "react-router-dom";
 import { FOOTER_LINKS, SITE_CONFIG } from "@/utils/constants";
-import { Wordmark } from "./Navbar";
 
 export const Footer = () => (
-  <footer className="bg-ink text-white">
-    <div className="wrap pb-28 pt-16 md:pb-16 lg:pt-20">
-      <div className="grid gap-12 lg:grid-cols-12">
+  <footer className="border-t border-zinc-200 bg-white text-zinc-950">
+    <div className="container-page pt-14 pb-24 md:py-16 lg:py-20">
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+        {/* Studio Brand Column */}
         <div className="lg:col-span-5">
-          <Link to="/" aria-label={`${SITE_CONFIG.name} home`} className="inline-block rounded-md [&_span]:!text-white">
-            <Wordmark size="lg" />
+          <Link to="/" className="group inline-flex items-center gap-3">
+            <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-zinc-950 font-mono text-xs font-semibold text-white transition-transform duration-200 group-hover:-translate-y-0.5">
+              NK
+            </span>
+            <div className="flex flex-col leading-none">
+              <span className="text-base font-bold tracking-tight text-zinc-950">
+                {SITE_CONFIG.name}
+              </span>
+              <span className="font-mono text-[11px] text-zinc-500">
+                {SITE_CONFIG.sanskrit}
+              </span>
+            </div>
           </Link>
-          <p lang="sa" className="mt-2 text-sm text-white/50">
-            {SITE_CONFIG.sanskrit}
+
+          <p className="mt-4 max-w-sm text-sm leading-relaxed text-zinc-600">
+            {SITE_CONFIG.description}
           </p>
-          <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/70">
-            An independent engineering studio building AI agents, SaaS products and secure backends for
-            founders worldwide.
-          </p>
-          <div className="mt-6 space-y-1 text-[15px]">
-            <a href={`mailto:${SITE_CONFIG.email}`} className="block w-fit font-semibold text-white hover:underline">
+
+          <div className="mt-6 flex flex-col gap-1.5 text-xs text-zinc-600">
+            <a
+              href={`mailto:${SITE_CONFIG.email}`}
+              className="w-fit font-mono font-medium text-zinc-900 transition-all duration-200 hover:translate-x-1 hover:underline underline-offset-4"
+            >
               {SITE_CONFIG.email}
             </a>
-            <p className="text-white/60">{SITE_CONFIG.location}</p>
+            <span className="font-mono text-zinc-500">{SITE_CONFIG.location}</span>
           </div>
         </div>
 
+        {/* Navigation Columns */}
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
           {FOOTER_LINKS.map((group) => (
             <div key={group.group}>
-              <h3 className="text-sm font-semibold text-white/50">{group.group}</h3>
-              <ul className="mt-4 space-y-3 text-[15px]">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-zinc-500">
+                {group.group}
+              </h3>
+              <ul className="mt-4 space-y-2.5 text-sm">
                 {group.items.map((item) => (
                   <li key={item.to}>
-                    <Link to={item.to} className="text-white/85 transition-colors hover:text-white">
+                    <Link
+                      to={item.to}
+                      className="inline-block text-zinc-600 transition-all duration-200 hover:translate-x-1 hover:text-zinc-950"
+                    >
                       {item.label}
                     </Link>
                   </li>
@@ -43,11 +60,12 @@ export const Footer = () => (
         </div>
       </div>
 
-      <div className="mt-16 flex flex-col justify-between gap-3 border-t border-white/15 pt-8 text-sm text-white/50 sm:flex-row">
-        <p>
-          © {new Date().getFullYear()} {SITE_CONFIG.name}. All rights reserved.
+      {/* Bottom Legal & System Bar */}
+      <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-zinc-200 pt-8 text-xs text-zinc-500 sm:flex-row sm:items-center">
+        <p>© {new Date().getFullYear()} {SITE_CONFIG.name}. All rights reserved.</p>
+        <p className="font-mono text-[11px] text-zinc-500">
+          Crafted in India · Deterministic Engineering &amp; Applied AI
         </p>
-        <p>Made in Jaipur, India.</p>
       </div>
     </div>
   </footer>

@@ -106,7 +106,7 @@ export const SalesConcierge = () => {
         transition={{ duration: 0.3, ease: EASE_OUT, delay: 0.6 }}
         whileHover={{ scale: 1.03 }}
         whileTap={{ scale: 0.97 }}
-        className="fixed bottom-4 right-4 z-50 inline-flex h-11 items-center gap-2 rounded-full border border-ink bg-ink px-4 text-xs font-semibold text-white shadow-[0_18px_40px_-12px_rgba(15,23,51,0.45)] transition-colors hover:bg-cobalt md:bottom-7 md:right-7 md:h-12 md:px-5"
+        className="fixed bottom-4 right-4 z-50 inline-flex h-11 items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950 px-4 text-xs font-semibold text-white shadow-[0_18px_40px_-12px_rgba(10,10,10,0.45)] transition-colors hover:bg-zinc-800 md:bottom-7 md:right-7 md:h-12 md:px-5"
       >
         <MessageSquare className="h-4 w-4" />
         <span className="sm:hidden">WhatsApp</span>
@@ -443,7 +443,7 @@ export const SalesConcierge = () => {
         aria-label={isOpen ? "Close Technical Advisor" : "Open Technical Advisor"}
         whileHover={{ scale: 1.03 }}
         whileTap={{ scale: 0.97 }}
-        className="inline-flex h-11 items-center gap-2 rounded-full border border-ink bg-ink px-4 text-xs md:h-12 md:gap-2.5 md:px-5 font-semibold text-white shadow-[0_18px_40px_-12px_rgba(15,23,51,0.45)] transition-colors hover:bg-cobalt"
+        className="inline-flex h-11 items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950 px-4 text-xs md:h-12 md:gap-2.5 md:px-5 font-semibold text-white shadow-[0_18px_40px_-12px_rgba(10,10,10,0.45)] transition-colors hover:bg-zinc-800"
       >
         {isOpen ? (
           <>

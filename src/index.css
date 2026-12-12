@@ -62,7 +62,7 @@
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
-    font-feature-settings: "kern", "liga";
+    font-feature-settings: "ss01", "cv11";
     overflow-x: clip;
     max-width: 100%;
   }
@@ -72,11 +72,6 @@
   h3,
   h4 {
     @apply tracking-tight;
-  }
-
-  :focus-visible {
-    outline: 2px solid #1E3FAE;
-    outline-offset: 3px;
   }
 
   .scrollbar-hide::-webkit-scrollbar {
@@ -207,49 +202,5 @@
 
   .group:hover .image-sheen::after {
     transform: none;
-  }
-}
-
-/* ============================================================
-   Porcelain & cobalt system (story-led pages)
-   ============================================================ */
-@layer components {
-  .wrap {
-    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
-  }
-  .display-xl {
-    @apply font-display font-semibold text-ink;
-    font-size: clamp(2.6rem, 6.2vw, 5.4rem);
-    line-height: 0.98;
-    letter-spacing: -0.035em;
-    font-variation-settings: "opsz" 96;
-  }
-  .display-lg {
-    @apply font-display font-semibold text-ink;
-    font-size: clamp(2rem, 4.2vw, 3.4rem);
-    line-height: 1.04;
-    letter-spacing: -0.03em;
-    font-variation-settings: "opsz" 72;
-  }
-  .display-md {
-    @apply font-display font-semibold text-ink;
-    font-size: clamp(1.45rem, 2.4vw, 2rem);
-    line-height: 1.12;
-    letter-spacing: -0.02em;
-    font-variation-settings: "opsz" 48;
-  }
-  .lede {
-    @apply text-mute;
-    font-size: clamp(1.05rem, 1.35vw, 1.2rem);
-    line-height: 1.6;
-  }
-  .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-cobalt px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-cobalt-deep;
-  }
-  .btn-quiet {
-    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-line bg-white px-6 py-3.5 text-[15px] font-semibold text-ink transition-colors hover:border-ink;
-  }
-  .link-ink {
-    @apply font-semibold text-cobalt underline decoration-cobalt/30 underline-offset-4 transition-colors hover:decoration-cobalt;
   }
 }

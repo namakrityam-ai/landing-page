@@ -9,19 +9,12 @@ export default {
     container: { center: true, padding: "1.25rem", screens: { "2xl": "1280px" } },
     extend: {
       fontFamily: {
-        sans: ["'Schibsted Grotesk'", "ui-sans-serif", "system-ui", "sans-serif"],
-        display: ["'Bricolage Grotesque'", "'Schibsted Grotesk'", "ui-sans-serif", "system-ui", "sans-serif"],
+        sans: ["'Plus Jakarta Sans'", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["'Plus Jakarta Sans'", "ui-sans-serif", "system-ui", "sans-serif"],
         serif: ["'Instrument Serif'", "Georgia", "serif"],
         mono: ["'JetBrains Mono'", "ui-monospace", "SFMono-Regular", "monospace"],
       },
       colors: {
-        // Jaipur blue-pottery palette
-        ink: "#0F1733",
-        cobalt: { DEFAULT: "#1E3FAE", deep: "#162F86", soft: "#E8EDFB" },
-        turq: { DEFAULT: "#2E9C97", soft: "#E3F4F3" },
-        glaze: "#F3F5FA",
-        line: "#DDE3EF",
-        mute: "#59627A",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
