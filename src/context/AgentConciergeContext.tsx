@@ -21,14 +21,6 @@ import type {
 } from "@/lib/salesAgentTypes";
 
 const STORAGE_KEY = "nk_showroom_concierge_v1";
-const PROACTIVE_DISMISSED_KEY = "nk_showroom_proactive_dismissed";
-
-// Pages where a visitor is already converting: never interrupt them with a popup.
-const NO_PROACTIVE_ROUTES = ["/contact", "/onboarding", "/privacy", "/terms", "/refund", "/legal"];
-const PROACTIVE_MIN_SECONDS = 20;
-const PROACTIVE_MIN_SCROLL = 45;
-
-export type AgentStatus = "checking" | "online" | "offline";
 
 interface SpotlightState {
   caption: string;
@@ -63,7 +55,6 @@ interface AgentConciergeContextValue {
   leadSaved: boolean;
   leadFinalized: boolean;
   agentHealth: AgentHealthResponse | null;
-  agentStatus: AgentStatus;
   setupHint: string | null;
   pageContext: PageContext;
   spotlight: SpotlightState | null;
@@ -145,21 +136,7 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
   });
 
   const [isOpen, setIsOpen] = useState(false);
-  const [proactiveDismissed, setProactiveDismissedState] = useState<boolean>(() => {
-    try {
-      return sessionStorage.getItem(PROACTIVE_DISMISSED_KEY) === "1";
-    } catch {
-      return false;
-    }
-  });
-  const setProactiveDismissed = useCallback((value: boolean) => {
-    setProactiveDismissedState(value);
-    try {
-      if (value) sessionStorage.setItem(PROACTIVE_DISMISSED_KEY, "1");
-    } catch {
-      // ignore storage errors
-    }
-  }, []);
+  const [proactiveDismissed, setProactiveDismissed] = useState(false);
   const [proactiveReady, setProactiveReady] = useState(false);
 
   const [messages, setMessages] = useState<ChatMessage[]>(() => {
@@ -195,7 +172,6 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
   const [leadSaved, setLeadSaved] = useState(false);
   const [leadFinalized, setLeadFinalized] = useState(false);
   const [agentHealth, setAgentHealth] = useState<AgentHealthResponse | null>(null);
-  const [agentStatus, setAgentStatus] = useState<AgentStatus>("checking");
   const [setupHint, setSetupHint] = useState<string | null>(null);
   const [spotlight, setSpotlight] = useState<SpotlightState | null>(null);
   const [showcaseSelection, setShowcaseSelection] = useState<ShowcaseSelection>({ nonce: 0 });
@@ -220,49 +196,27 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
   useEffect(() => {
     let active = true;
     fetch("/api/sales-agent", { method: "GET", cache: "no-store" })
-      .then((res) => {
-        // Static hosts (e.g. Firebase SPA rewrites) answer with index.html, not JSON.
-        const type = res.headers.get("content-type") || "";
-        return res.ok && type.includes("application/json") ? res.json() : null;
-      })
+      .then((res) => (res.ok ? res.json() : null))
       .then((data: AgentHealthResponse | null) => {
-        if (!active) return;
-        if (data?.ok) {
+        if (active && data?.ok) {
           setAgentHealth(data);
-          setAgentStatus("online");
-        } else {
-          setAgentStatus("offline");
         }
       })
       .catch(() => {
-        // Offline or static-only deployment without /api/sales-agent
-        if (active) setAgentStatus("offline");
+        // Offline or static-only preview without /api/sales-agent
       });
     return () => {
       active = false;
     };
   }, []);
 
-  // Non-intrusive showroom greeting: only when the advisor is actually live, never on
-  // conversion/legal pages, never on small screens (it would cover the content), and
-  // only after real engagement (20s dwell or ~half the page scrolled).
+  // Smart non-intrusive showroom greeting trigger (after 6s dwell or >=24% scroll)
   useEffect(() => {
     if (isOpen || proactiveDismissed || proactiveReady) return;
-    if (agentStatus !== "online") return;
-    if (NO_PROACTIVE_ROUTES.includes(pageContext.pathname)) return;
-    if (typeof window !== "undefined" && window.innerWidth < 768) return;
-    if (pageContext.timeOnPageSec >= PROACTIVE_MIN_SECONDS || pageContext.scrollDepth >= PROACTIVE_MIN_SCROLL) {
+    if (pageContext.timeOnPageSec >= 6 || pageContext.scrollDepth >= 24) {
       setProactiveReady(true);
     }
-  }, [
-    agentStatus,
-    isOpen,
-    proactiveDismissed,
-    proactiveReady,
-    pageContext.pathname,
-    pageContext.timeOnPageSec,
-    pageContext.scrollDepth,
-  ]);
+  }, [isOpen, proactiveDismissed, proactiveReady, pageContext.timeOnPageSec, pageContext.scrollDepth]);
 
   const triggerSpotlight = useCallback((caption: string, sectionId?: string) => {
     if (spotlightTimerRef.current) {
@@ -443,7 +397,7 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
       setProactiveDismissed(true);
       void sendMessage(prompt);
     },
-    [sendMessage, setProactiveDismissed],
+    [sendMessage],
   );
 
   const resetSession = useCallback(() => {
@@ -465,7 +419,6 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
 
   const proactiveGreeting = useMemo(() => {
     if (!proactiveReady || proactiveDismissed || isOpen) return null;
-    if (NO_PROACTIVE_ROUTES.includes(pageContext.pathname)) return null;
     return buildProactiveGreeting(pageContext);
   }, [isOpen, pageContext, proactiveDismissed, proactiveReady]);
 
@@ -483,7 +436,6 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
       leadSaved,
       leadFinalized,
       agentHealth,
-      agentStatus,
       setupHint,
       pageContext,
       spotlight,
@@ -500,7 +452,6 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
     [
       activeCapturePrompt,
       agentHealth,
-      agentStatus,
       isOpen,
       isSending,
       lead,
@@ -518,7 +469,6 @@ export const AgentConciergeProvider = ({ children }: { children: ReactNode }) =>
       stage,
       setupHint,
       submitQuickCapture,
-      setProactiveDismissed,
     ],
   );
 

@@ -7,8 +7,7 @@ import {
   useSpring,
   useTransform,
 } from "framer-motion";
-import { ArrowRight, ArrowUpRight, CheckCircle2, MessageSquare, Plus } from "lucide-react";
-import { buildWhatsAppUrl } from "@/lib/submissions";
+import { ArrowRight, ArrowUpRight, CheckCircle2, Plus } from "lucide-react";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { CapabilitiesShowcase } from "@/components/sections/CapabilitiesShowcase";
@@ -63,12 +62,6 @@ const POST_IMAGES: Record<VisualVariant, string> = {
   research: HERO_CENTERPIECE_IMG,
   journal: STUDIO_ABOUT_IMG,
 };
-
-const NEXT_STEPS = [
-  "A senior engineer reviews your brief within 24h",
-  "30-minute architecture call under mutual NDA",
-  "Fixed milestones & pricing within 3–5 business days",
-];
 
 const MARQUEE_TICKERS = [
   "Deterministic Multi-Agent Systems",
@@ -331,7 +324,7 @@ const Home = () => {
                   transition={{ duration: 0.45, ease: EASE_OUT }}
                   className="absolute inset-0"
                 >
-                  <img loading="lazy" decoding="async"
+                  <img
                     src={principleImage}
                     alt={currentPrinciple.title}
                     className="h-full w-full object-cover contrast-[1.05] brightness-[1.02]"
@@ -628,25 +621,15 @@ const Home = () => {
 
             <div className="flex flex-col justify-between gap-6 px-6 py-8 md:flex-row md:items-center md:px-10 md:py-10">
               <div className="max-w-xl">
-                <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500">
+                <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400">
                   Start an Engagement
                 </span>
                 <h2 className="mt-2 text-2xl font-bold tracking-tight text-zinc-950 md:text-4xl">
-                  Tell us what you&apos;re building.{" "}
+                  Ready to build software with{" "}
                   <span className="font-serif italic font-normal text-zinc-600">
-                    Get a fixed scope &amp; price in days.
+                    verifiable architecture?
                   </span>
                 </h2>
-                <ol className="mt-5 grid gap-2.5 text-xs text-zinc-600 sm:grid-cols-3 sm:gap-4">
-                  {NEXT_STEPS.map((step, i) => (
-                    <li key={step} className="flex items-start gap-2">
-                      <span className="mt-px inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-zinc-100 font-mono text-[10px] font-semibold text-zinc-950">
-                        {i + 1}
-                      </span>
-                      <span className="leading-relaxed">{step}</span>
-                    </li>
-                  ))}
-                </ol>
               </div>
 
               <div className="flex shrink-0 flex-wrap gap-3">
@@ -657,17 +640,12 @@ const Home = () => {
                   Start a Project
                   <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
                 </Link>
-                <a
-                  href={buildWhatsAppUrl(
-                    "Hello NAMA Krityam team — I would like to discuss an engineering or AI project.",
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/contact"
                   className="btn-lift-outline inline-flex items-center gap-2 rounded-full border border-zinc-300 bg-white px-6 py-3 text-xs font-semibold text-zinc-950 md:text-sm"
                 >
-                  <MessageSquare className="h-4 w-4" />
-                  Chat on WhatsApp
-                </a>
+                  Contact Us
+                </Link>
               </div>
             </div>
           </motion.div>

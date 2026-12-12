@@ -182,7 +182,7 @@ const Resources = () => {
                         <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-zinc-200 bg-white text-zinc-600 transition-all duration-200 group-hover:border-zinc-950 group-hover:bg-zinc-950 group-hover:text-white">
                           <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </span>
-                        <span className="mt-3 inline-flex items-center gap-1 font-mono text-[10px] text-zinc-500 transition-colors group-hover:text-zinc-950">
+                        <span className="mt-3 inline-flex items-center gap-1 font-mono text-[10px] text-zinc-400 transition-colors group-hover:text-zinc-950">
                           <BookOpen className="h-3 w-3" />
                           <span>Read</span>
                         </span>

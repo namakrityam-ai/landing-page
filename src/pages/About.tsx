@@ -246,7 +246,7 @@ const About = () => {
                   </text>
                 </svg>
 
-                <span className="mt-3 font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-500">
+                <span className="mt-3 font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400">
                   Hover quadrants to rotate compass
                 </span>
               </div>
@@ -262,7 +262,7 @@ const About = () => {
                       exit={{ opacity: 0, y: -10 }}
                       transition={{ duration: 0.24, ease: EASE_OUT }}
                     >
-                      <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">
                         Operating Principle {currentPillar.number} of 0
                         {STUDIO_ADVANTAGES.length}
                       </span>
@@ -336,7 +336,7 @@ const About = () => {
                 className="group relative flex items-center justify-between gap-4 py-5 transition-colors hover:bg-zinc-50/60"
               >
                 <div>
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
                     01 · Structured Intake
                   </span>
                   <span className="mt-1 block text-lg font-bold text-zinc-950">
@@ -357,7 +357,7 @@ const About = () => {
                 className="group relative flex items-center justify-between gap-4 py-5 transition-colors hover:bg-zinc-50/60"
               >
                 <div>
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
+                  <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
                     02 · Direct Engineering Line
                   </span>
                   <span className="mt-1 block text-lg font-bold text-zinc-950">

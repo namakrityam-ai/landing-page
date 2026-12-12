@@ -40,7 +40,7 @@ export const Footer = () => (
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
           {FOOTER_LINKS.map((group) => (
             <div key={group.group}>
-              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-zinc-500">
+              <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-zinc-400">
                 {group.group}
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm">
@@ -63,7 +63,7 @@ export const Footer = () => (
       {/* Bottom Legal & System Bar */}
       <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-zinc-200 pt-8 text-xs text-zinc-500 sm:flex-row sm:items-center">
         <p>© {new Date().getFullYear()} {SITE_CONFIG.name}. All rights reserved.</p>
-        <p className="font-mono text-[11px] text-zinc-500">
+        <p className="font-mono text-[11px] text-zinc-400">
           Crafted in India · Deterministic Engineering &amp; Applied AI
         </p>
       </div>

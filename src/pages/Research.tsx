@@ -158,7 +158,7 @@ const Research = () => {
                     </div>
 
                     <div>
-                      <span className="block truncate font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-500">
+                      <span className="block truncate font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400">
                         {tag.split("·")[0].trim()}
                       </span>
                       <h3 className="mt-1 text-base font-bold leading-snug text-zinc-950">
@@ -187,7 +187,7 @@ const Research = () => {
                       : "border-zinc-200 bg-white/70",
                   )}
                 >
-                  <span className="font-mono text-[10px] font-semibold text-zinc-500">
+                  <span className="font-mono text-[10px] font-semibold text-zinc-400">
                     STAGE {step.number}
                   </span>
                   <p className="mt-1 text-xs font-bold text-zinc-950">
@@ -210,7 +210,7 @@ const Research = () => {
                 className="grid items-center gap-6 lg:grid-cols-12"
               >
                 <div className="h-[155px] min-w-0 overflow-hidden rounded-md border border-zinc-200 bg-zinc-100 lg:col-span-4">
-                  <img loading="lazy" decoding="async"
+                  <img
                     src={currentImg}
                     alt={currentStep.title}
                     className="h-full w-full object-cover contrast-[1.06] brightness-[1.02]"
@@ -375,7 +375,7 @@ const Research = () => {
                   </p>
                 </div>
 
-                <span className="mt-4 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500 transition-colors group-hover:text-zinc-950">
+                <span className="mt-4 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400 transition-colors group-hover:text-zinc-950">
                   Reference Standard
                 </span>
               </a>

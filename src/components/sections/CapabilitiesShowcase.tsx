@@ -137,7 +137,7 @@ export const CapabilitiesShowcase = () => {
                   >
                     {/* Left Unobstructed Studio Visual Stage */}
                     <div className="image-sheen relative col-span-6 h-full min-h-0 overflow-hidden bg-zinc-100">
-                      <img loading="lazy" decoding="async"
+                      <img
                         src={imgSrc}
                         alt={service.title}
                         className="h-full w-full object-cover contrast-[1.06] brightness-[1.02] transition-transform duration-700 ease-out group-hover:scale-[1.04]"
@@ -169,7 +169,7 @@ export const CapabilitiesShowcase = () => {
                     {/* Right Clean Editorial Spec Column — Sized cleanly with zero clipping */}
                     <div className="col-span-6 flex min-h-0 flex-col justify-between border-l border-zinc-100 bg-white p-5 xl:p-6">
                       <div className="min-w-0">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
                           0{idx + 1} · {service.group}
                         </span>
                         <h3 className="mt-1 text-lg font-bold leading-snug text-zinc-950 xl:text-xl">
@@ -253,7 +253,7 @@ export const CapabilitiesShowcase = () => {
 
                     {/* Bottom Block: Clean Foreground Typography over White Left Side */}
                     <div className="relative z-10 max-w-[74%]">
-                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
+                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
                         {service.group}
                       </span>
                       <h3 className="mt-0.5 truncate text-sm font-bold text-zinc-950 xl:text-base">
@@ -301,7 +301,7 @@ export const CapabilitiesShowcase = () => {
                       <Icon className="h-4 w-4" />
                     </span>
                     <div>
-                      <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">
+                      <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">
                         0{idx + 1} · {service.group}
                       </span>
                       <span className="text-sm font-bold text-zinc-950">
@@ -323,7 +323,7 @@ export const CapabilitiesShowcase = () => {
                     >
                       <div className="space-y-4 p-4">
                         <div className="h-44 w-full overflow-hidden rounded-md border border-zinc-200 bg-zinc-100">
-                          <img loading="lazy" decoding="async"
+                          <img
                             src={imgSrc}
                             alt={service.title}
                             className="h-full w-full object-cover contrast-[1.05] brightness-[1.02]"

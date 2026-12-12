@@ -26,7 +26,6 @@ export const SalesConcierge = () => {
     leadSaved,
     leadFinalized,
     agentHealth,
-    agentStatus,
     setupHint,
     activeCapturePrompt,
     proactiveGreeting,
@@ -90,30 +89,6 @@ export const SalesConcierge = () => {
   const providerLabel = agentHealth?.configured
     ? `Live · ${agentHealth.provider}`
     : "Guided Mode";
-
-  // No live advisor backend (static hosting): never show a chat that can only fail.
-  // Offer the channel that always works instead.
-  if (agentStatus === "checking") return null;
-  if (agentStatus === "offline") {
-    return (
-      <motion.a
-        href={whatsappHref}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Message NAMA Krityam on WhatsApp"
-        initial={{ opacity: 0, y: 12, scale: 0.92 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={{ duration: 0.3, ease: EASE_OUT, delay: 0.6 }}
-        whileHover={{ scale: 1.03 }}
-        whileTap={{ scale: 0.97 }}
-        className="fixed bottom-4 right-4 z-50 inline-flex h-11 items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950 px-4 text-xs font-semibold text-white shadow-[0_18px_40px_-12px_rgba(10,10,10,0.45)] transition-colors hover:bg-zinc-800 md:bottom-7 md:right-7 md:h-12 md:px-5"
-      >
-        <MessageSquare className="h-4 w-4" />
-        <span className="sm:hidden">WhatsApp</span>
-        <span className="hidden sm:inline">Chat with an engineer</span>
-      </motion.a>
-    );
-  }
 
   return (
     <div className="fixed bottom-4 right-4 z-50 flex max-w-[calc(100vw-2rem)] flex-col items-end gap-3 md:bottom-7 md:right-7">
@@ -443,20 +418,18 @@ export const SalesConcierge = () => {
         aria-label={isOpen ? "Close Technical Advisor" : "Open Technical Advisor"}
         whileHover={{ scale: 1.03 }}
         whileTap={{ scale: 0.97 }}
-        className="inline-flex h-11 items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950 px-4 text-xs md:h-12 md:gap-2.5 md:px-5 font-semibold text-white shadow-[0_18px_40px_-12px_rgba(10,10,10,0.45)] transition-colors hover:bg-zinc-800"
+        className="inline-flex h-12 items-center gap-2.5 rounded-full border border-zinc-800 bg-zinc-950 px-5 text-xs font-semibold text-white shadow-[0_18px_40px_-12px_rgba(10,10,10,0.45)] transition-colors hover:bg-zinc-800"
       >
         {isOpen ? (
           <>
             <X className="h-4 w-4" />
-            <span className="hidden sm:inline">Close Advisor</span>
-            <span className="sm:hidden">Close</span>
+            <span>Close Advisor</span>
           </>
         ) : (
           <>
             <span className="animate-pulse-beam h-2 w-2 rounded-full bg-white" />
             <Sparkles className="h-3.5 w-3.5" />
-            <span className="sm:hidden">Ask us</span>
-            <span className="hidden sm:inline">Talk to Advisor</span>
+            <span>Talk to Advisor</span>
           </>
         )}
       </motion.button>
